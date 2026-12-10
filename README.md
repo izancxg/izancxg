@@ -7,7 +7,7 @@ Building [TENTO](https://tentotag.com) — Pulso, a keychain that pauses distrac
 
 
 ### What I'm building now
-- **TENTO · Pulso**: NFC keychain + iPhone app (iOS 17+) to pause apps with Apple Screen Time. For kids, bought by parents.
+- **TENTO · Pulso**: NFC keychain + iPhone app to pause apps with Apple Screen Time. For kids, bought by parents.
 - **Tilo**: Soon.
 
 ### Find me
