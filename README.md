@@ -15,6 +15,3 @@ Previously into Red Team and Python. Now building in public, sharing what I lear
 - 🌐 [zyvera.es](https://zyvera.es)
 - 💼 [LinkedIn](https://www.linkedin.com/in/izancanogonzalez)
 - 🐦 [X — @izancxg](https://x.com/izancxg)
-
-### Stack
-Python · C++ · PHP · Laravel · React
