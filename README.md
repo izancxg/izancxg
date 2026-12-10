@@ -11,6 +11,7 @@ Building [TENTO](https://tentotag.com) — Pulso, a keychain that pauses distrac
 - **Tilo**: Soon.
 
 ### Find me
-- 🌐 [tentotag.com](https://tentotag.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/izancanogonzalez)
-- 🐦 [X — @izancxg](https://x.com/izancxg)
+
+[![TENTO](https://img.shields.io/badge/TENTO-000000?style=flat&logo=googlechrome&logoColor=white)](https://tentotag.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/izancanogonzalez)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/izancxg)
